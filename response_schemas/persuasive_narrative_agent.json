@@ -1,0 +1,18 @@
+{
+  "agent_name": "Persuasive Narrative Agent",
+  "agent_id": "699a4c12806e906f9a18ad19",
+  "agent_type": "sub_agent",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "description": "Crafts FOMO-inducing, audience-adaptive copy — translates technical concepts into investor-grade value propositions, consumer-friendly benefits, crypto-native terminology, and normie-accessible explanations simultaneously",
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "status": { "type": "string" },
+      "narrative_sections": { "type": "string" },
+      "audience_tone": { "type": "string" },
+      "key_themes": { "type": "string" }
+    },
+    "required": ["status", "narrative_sections", "audience_tone", "key_themes"]
+  }
+}

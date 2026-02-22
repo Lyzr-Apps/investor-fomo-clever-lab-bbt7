@@ -1,0 +1,30 @@
+{
+  "agent_name": "Pitch Deck Coordinator",
+  "agent_id": "699a4c2730701b2ab68f9c5c",
+  "description": "Orchestrates the deck generation workflow \u2014 routes user preferences to sub-agents, coordinates content extraction with persuasive writing and deck structuring, and aggregates final slide-by-slide presentation output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "deck_title": "string",
+    "total_slides": "string",
+    "audience_tone": "string",
+    "slides": "string"
+  },
+  "example_response": {
+    "status": "sample string",
+    "deck_title": "sample string",
+    "total_slides": "sample string",
+    "audience_tone": "sample string",
+    "slides": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

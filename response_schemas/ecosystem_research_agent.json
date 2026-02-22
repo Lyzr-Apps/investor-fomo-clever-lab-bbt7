@@ -1,0 +1,32 @@
+{
+  "agent_name": "Ecosystem Research Agent",
+  "agent_id": "699a4bf330701b2ab68f9c5a",
+  "agent_type": "sub_agent",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "699a4bdc3dc9e9e528282692",
+  "description": "Extracts and organizes all relevant data from YieldLoop whitepaper and appendix — tokenomics, security architecture, redemption flows, claims processes, NFT utility, yield mechanics, and risk controls",
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "status": { "type": "string" },
+      "ecosystem_data": {
+        "type": "object",
+        "properties": {
+          "tokenomics": { "type": "string" },
+          "security": { "type": "string" },
+          "redemption_flows": { "type": "string" },
+          "claims_processes": { "type": "string" },
+          "nft_utility": { "type": "string" },
+          "yield_mechanics": { "type": "string" },
+          "risk_controls": { "type": "string" },
+          "key_differentiators": { "type": "string" },
+          "investor_concerns": { "type": "string" }
+        },
+        "required": ["tokenomics", "security", "redemption_flows", "claims_processes", "nft_utility", "yield_mechanics", "risk_controls", "key_differentiators", "investor_concerns"]
+      }
+    },
+    "required": ["status", "ecosystem_data"]
+  }
+}

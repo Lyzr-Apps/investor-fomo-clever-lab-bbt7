@@ -1,0 +1,27 @@
+{
+  "agents": {
+    "manager": {
+      "name": "Pitch Deck Coordinator",
+      "agent_id": "699a4c2730701b2ab68f9c5c",
+      "file_output": true
+    },
+    "ecosystem_research": {
+      "name": "Ecosystem Research Agent",
+      "agent_id": "699a4bf330701b2ab68f9c5a",
+      "has_kb": true,
+      "rag_id": "699a4bdc3dc9e9e528282692"
+    },
+    "persuasive_narrative": {
+      "name": "Persuasive Narrative Agent",
+      "agent_id": "699a4c12806e906f9a18ad19"
+    },
+    "deck_structure": {
+      "name": "Deck Structure Agent",
+      "agent_id": "699a4c122248bbbc86582b65"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699a4bdc3dc9e9e528282692",
+    "name": "yieldloop_whitepaper_kb"
+  }
+}
